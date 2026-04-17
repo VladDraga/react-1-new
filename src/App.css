@@ -1,0 +1,81 @@
+.App {
+  text-align: center;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* background-color: #f8f9fa; */
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #1e3a8a;
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 20px;
+  color: #374151;
+  margin: 15px 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+  margin: 25px 0;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #1e40af;
+  text-decoration: underline;
+}
+
+h2 {
+  color: #1e3a8a;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  font-size: 25px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+li {
+  background-color: #3b82f6;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(59, 130, 246, 0.3);
+  transition: all 0.3s ease;
+}
+
+li:hover {
+  background-color: #1e40af;
+  transform: translateY(-3px);
+}
+
+strong {
+  color: #16a34a;
+  font-size: 20px;
+}
